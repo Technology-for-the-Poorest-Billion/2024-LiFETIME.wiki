@@ -1,0 +1,1 @@
+[Gas evolution behaviors for several cathode materials in Li-Ion batteries.pdf](https://github.com/Technology-for-the-Poorest-Billion/2024-LiFETIME/files/15292523/Gas.evolution.behaviors.for.several.cathode.materials.in.Li-Ion.batteries.pdf)
