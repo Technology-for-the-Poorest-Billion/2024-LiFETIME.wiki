@@ -17,7 +17,7 @@
 There is a 2023 correction to this article, where they had accidentally placed figure 12 twice.
 - Incremental capacity analysis $\frac{dQ}{dV} = f(V)$, first introduced by [[#Bloom-2005]] can identify battery degradation modes.
 - Current, voltage (things we already sense) => material chemistry/thermo => state of battery.
-- Analysis is chemistry dependent  -> unknown generality -> Literature is a "minefield" according to [[#Xu-2022]]
+- Analysis is chemistry dependent  -> unknown generality -> Literature is a "minefield" according to [[[#Xu-2022]]]
 - Article provides synthetic and real training set.
 #todo unfinished
 
