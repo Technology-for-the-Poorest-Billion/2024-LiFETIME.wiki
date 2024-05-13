@@ -46,20 +46,23 @@ Different ECM for each battery system
 
 ## Key degradation modes of Lithium-ion batteries:
 
-SEI layer formation
+**SEI layer formation**
 * Permanently binds some Li
 * Reduces capacity as less Li+ available to move
-Lithium plating
+
+**Lithium plating**
 * Occurs when charging at cold temperatures or fast charging
 * Graphite can’t accept the Li+ well or quickly enough so Li builds up as a plate
 * This can lead to dendritic formation which can even stretch across the electrolyte and through the separator to cause short circuiting
-Particle fracture
+
+**Particle fracture**
 * Caused by thermal cycling
 * Opens up more surface area for SEI to occur leading to more capacity loss
-Structural disordering
+
+**Structural disordering**
 * Happens in the presence of moisture
 * Electrolyte reacts to form acidic HF
-This acid then reacts with the lithium oxide at the cathode, causing loss of electrolyte and reducing Li availability
+* This acid then reacts with the lithium oxide at the cathode, causing loss of electrolyte and reducing Li availability
 
 ![](https://pubs.rsc.org/image/article/2021/CP/d1cp00359c/d1cp00359c-f1_hi-res.gif)
 
