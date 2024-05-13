@@ -1,9 +1,15 @@
 # Project Objectives from LiFETIME
-**Objective One:** Review existing literature on lithium-ion cell modeling. Consider metrics such as model complexity, applicability to real-world cells, accuracy, and flexibility (i.e. is the model specific to one cell, or could it be used generally).
-
-**Objective Two:** Building on the knowledge gained from literature, develop a model suitable for practical analysis of real-world cells. The goal here is to produce a model which captures the complexity of Li-Ion cells well enough for sufficiently accurate modeling (you will need to decide what ‘sufficient’ means), without being so complex that it’s either highly specific to one cell, or impractical to measure/infer parameters from a cell. This could be achieved by replicating/combining elements of models from literature or developing a novel model.
-
-**Objective Three:** Validate the model against cell cycling data and discuss how well it captures real cell behaviour, consider what trade-offs were necessary for practical model implementation. What do you need to be able to measure/infer from a real cell for a suitably accurate model? Consider evaluating the model for a range of possible uses e.g. on-device implementation, power requirements, synthetic data generation, unsupervised machine learning coupling.
+1. **Literature Review** - Consider
+	2. Model complexity
+	3. Applicability to real-world cells
+	4. Accuracy
+	5. Flexibility (i.e. is the model specific to one cell, or generic)
+2. Develop a model with sufficient accuracy and generality.
+	1. Provide a definition of sufficient.
+	2. Generality sufficient that it is practical to measure/infer parameters and applicable to many cells.
+3. Validate against the dataset, discuss how well it captures real cell behaviour.
+	1. Consider what trade-offs were necessary. (Practicality vs Accuracy)
+	2. Evaluate model for range of possible uses eg. On-device implementation, synthetic data generation (which would allow for unsupervised ML coupling), power requirements.
 
 # Initial proposal on Thursday 11am requiring:
 
