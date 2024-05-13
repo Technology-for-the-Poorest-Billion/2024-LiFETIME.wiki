@@ -68,12 +68,12 @@ Different ECM for each battery system
 
 Reference: Edge, Jacqueline & O'Kane, Simon & Prosser, Ryan & Kirkaldy, Niall & Patel, Anisha & Hales, Alastair & Ghosh, Abir & Ai, Weilong & Chen, Jingyi & Jiang, Jason & Li, Shen & Pang, Mei-Chin & Bravo Diaz, Laura & Tomaszewska, Anna & Marzook, Mohamed & Radhakrishnan, Karthik & Wang, Huizhi & Patel, Yatish & Wu, Billy & Offer, Gregory. (2021). Lithium Ion Battery Degradation: What you need to know. Physical Chemistry Chemical Physics. 23. 10.1039/D1CP00359C. 
 
-## Applying ML to this problem:
+## Some initial thoughts on applying ML to this problem:
 
 * Data from ~30 lithium ion batteries being charged and discharged until degradation from an experiment 
 * We need a variable for degradation
-* State of Health (SOH): current capacity/ original capacity
-* We need some understanding of how different failure modes change what is measured and rate of degradation
+> * State of Health (SOH): current capacity/ original capacity
+* We need some understanding of how different failure modes change the readings and the rate of degradation
 * Can apply ML to unsupervised learning for a broad approach or use inference to obtain ECM parameters (more likely option)
 
 Objective: We want to be able to take a battery that has been used and tell how much it has degraded from a small sample of charging data from that battery.
