@@ -40,6 +40,5 @@ Zhang, Y., Tang, Q., Zhang, Y. et al. Identifying degradation patterns of lithiu
 
 https://youtu.be/_lkkm3CHuJA?si=D884nAByqnKl3JT3
 https://github.com/rochan17/degradation-patterns-of-lithium-ion-batteries-from-impedance-spectroscopy
-https://www.nature.com/articles/s41467-020-15235-7#citeas
 
 [s41467-020-15235-7 (1).pdf](https://github.com/Technology-for-the-Poorest-Billion/2024-LiFETIME/files/15292560/s41467-020-15235-7.1.pdf)
