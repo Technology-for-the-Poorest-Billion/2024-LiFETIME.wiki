@@ -44,7 +44,7 @@ EIS spectrum changes with cycle number, making it a good indicator of degradatio
 EIS data is interpreted using an ECM, using a parametric model
 Different ECM for each battery system
 
-## Key degradation modes:
+## Key degradation modes of Lithium-ion batteries:
 
 SEI layer formation
 * Permanently binds some Li
