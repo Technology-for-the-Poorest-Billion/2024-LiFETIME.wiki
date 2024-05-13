@@ -6,7 +6,7 @@
 	- Charge
 	- Health
 	- Temperature
-- Parameters extracted using least-squares and the[ Levenberg-Marquardt]([Levenberg–Marquardt algorithm - Wikipedia](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm)) algorithm.
+- Parameters extracted using least-squares and the [Levenbery-Marquardt](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm) algorithm.
 ###### Results
 - 2 RC + 1 R element sufficient for lower dynamics.
 - 5 RC or a constant phase element promising for larger dynamics or diagnostics.
