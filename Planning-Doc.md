@@ -48,6 +48,7 @@ __"If you're interested in any other parameters, please let us know."__
 - Have you looked at the data, visualised it?
 
 **Approach**
+
 One route:
 - Choose an ECM model, one for each battery type?
 - Perform optimisation to determine the parameters
