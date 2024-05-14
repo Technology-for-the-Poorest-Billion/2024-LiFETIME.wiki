@@ -75,6 +75,7 @@ https://iopscience.iop.org/article/10.1149/1945-7111/ac6d13
 - Knee => End of Life. Reverse is not true, as cell can reach 80% whilst still having plenty of operational life left (ie not having reached the knee).
 - ML should be able to predict the first 3, other methods have been reasonably successful at predicting the knee.
 - Further reading -> What does the post-knee behaviour look like and is the cell still usable post-knee? If it isn't usable post-knee then knee prediction can be used as a definition of end-of-life.
+-> Read https://www.sciencedirect.com/science/article/pii/S2666546820300069 once post-knee behaviour known. Could be useful in informing ML approaches to knee prediction.
 
 ## Some initial thoughts on applying ML to this problem:
 
