@@ -79,6 +79,15 @@ https://iopscience.iop.org/article/10.1149/1945-7111/ac6d13
 
 ## Some initial thoughts on applying ML to this problem:
 
+**Microsoft have done it!**
+
+- Report goes through A LOT of methods and how they performed
+
+[2310.14714v5.pdf](https://github.com/Technology-for-the-Poorest-Billion/2024-LiFETIME/files/15310474/2310.14714v5.pdf)
+
+https://www.microsoft.com/en-us/research/publication/batteryml-an-open-source-platform-for-machine-learning-on-battery-degradation/
+
+
 * Data from ~30 lithium ion batteries being charged and discharged until degradation from an experiment 
 * We need a variable for degradation
 > * State of Health (SOH): current capacity/ original capacity
