@@ -37,18 +37,20 @@
 - Plan time… Gantt chart? What are our aims and who is going to focus on what
 
 ### Questions for team:
-**Data **
+**Data**
 - Why are some cells missing
 - Are there other parameters that you have? 
 __"If you're interested in any other parameters, please let us know."__
 - Should we be looking at open source data too?
 - Is EIS data more useful as an indicator of degradation? 
 
+**What has the team done in the past?**
+- Have you looked at the data, visualised it?
+
 **Approach**
 One route:
 - Choose an ECM model, one for each battery type?
 - Perform optimisation to determine the parameters
 
-**What has the team done in the past?**
-- Have you looked at the data, visualised it?
+
 
