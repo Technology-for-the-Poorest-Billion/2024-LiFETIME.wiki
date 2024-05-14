@@ -36,7 +36,7 @@
 - Define our own objectives more precisely, our approach, division of work
 - Plan time… Gantt chart? What are our aims and who is going to focus on what
 
-### Questions for team:
+# Questions for team:
 **Data**
 - Why are some cells missing
 - Are there other parameters that you have? 
