@@ -37,6 +37,18 @@
 - Plan time… Gantt chart? What are our aims and who is going to focus on what
 
 ### Questions for team:
-- What is data from (is it EIS, charging), format
-- Can you add the data to the repository
-- Which battery type is the data from, can we focus on this or do we need to consider various cell types?
+**Data **
+- Why are some cells missing
+- Are there other parameters that you have? 
+__"If you're interested in any other parameters, please let us know."__
+- Should we be looking at open source data too?
+- Is EIS data more useful as an indicator of degradation? 
+
+**Approach**
+One route:
+- Choose an ECM model, one for each battery type?
+- Perform optimisation to determine the parameters
+
+**What has the team done in the past?**
+- Have you looked at the data, visualised it?
+
