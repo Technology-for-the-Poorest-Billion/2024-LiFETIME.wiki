@@ -21,6 +21,9 @@ There is a 2023 correction to this article, where they had accidentally placed f
 - Article provides synthetic and real training set.
 #todo unfinished
 
+### More on ICA
+[ICA - Lucas Albuquerque.pdf](https://github.com/Technology-for-the-Poorest-Billion/2024-LiFETIME/files/15310935/ICA.-.Lucas.Albuquerque.pdf)
+
 # Further Reading
 ## Xu-2022
 *Xu, K. (2022). Navigating the minefield of battery literature. Commun. Mat. 3(1), 31. doi:10.1038/s43246-022-00251-5*
@@ -45,6 +48,11 @@ EIS data is interpreted using an ECM, using a parametric model
 Different ECM for each battery system
 
 ## Key degradation modes of Lithium-ion batteries:
+
+**LLI:** Loss of lithium inventory
+**LAM:** Loss of active materials
+**ORI:** Ohmic resistance increase
+**FRD:** Faradic Rate Degradation
 
 **SEI layer formation**
 * Permanently binds some Li
