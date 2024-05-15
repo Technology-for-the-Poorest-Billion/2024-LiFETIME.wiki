@@ -1,3 +1,14 @@
+# Schedule
+Wednesday 15th: 1st Meeting with LiFETIME
+Thursday 16th: Proposal Presentation
+Monday 20th: 2nd Meeting with LiFETIME
+(Deliverable) Thursday 23rd: Interim Presentation (including complete process proposal, model & data choice + data processing)
+Monday 27th: Have a functional model ready.
+- Validate model.
+- Visualise the model.
+Tue 4th: Final Presentation
+Thu 6th: Documentation Deadline.
+
 # Project Objectives from LiFETIME
 1. **Literature Review** - Consider
 	2. Model complexity
@@ -53,5 +64,9 @@ One route:
 - Choose an ECM model, one for each battery type?
 - Perform optimisation to determine the parameters
 
+# Interim Presentation
+- Know whether using EIS, ICA
+- Know what model is being used.
+- Know how we're training it.
 
 
