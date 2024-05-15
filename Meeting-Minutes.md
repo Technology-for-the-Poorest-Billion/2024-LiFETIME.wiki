@@ -2,9 +2,9 @@
 
 ### Work the team has already done:
 - Took open source data and performed ICA 
-- Took the derivative wrt to voltage, smoothed noise with a kalman filter
-- Used a GP model to 
-- 
+- Took the derivative wrt to voltage, smoothed noise with a Gaussian filter
+- They found a clear relationship between ICA curve peak value and peak position when plotted against SOH
+- GP model was applied and found that predictions had very low mean error
 
 ### Data:
 - Current from constant voltage test
