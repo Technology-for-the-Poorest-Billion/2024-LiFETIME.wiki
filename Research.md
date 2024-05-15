@@ -1,6 +1,5 @@
 ## Analysis of Lithium-Ion Battery Models Based on Electrochemical Impedance Spectroscopy.
 *Westerhoff, U., Kurbach, K., Lienesch, F. & Kurrat, M. Analysis of Lithium-Ion Battery Models Based on Electrochemical Impedance Spectroscopy. Energy Technol. 4, 1620–1630 (2016).*
-[[Analysis of Li-Ion Battery Models based on Electrochemical Impedance Spectroscopy.pdf]]
 ###### What does the paper do?
 - Presents and evaluates equivalent circuit models based on accuracy (based on difference between simulated and measured impedance spectra) and parameterization time.
 - Impedance spectra measured at different states of
