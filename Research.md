@@ -1,15 +1,42 @@
 ## Analysis of Lithium-Ion Battery Models Based on Electrochemical Impedance Spectroscopy.
 *Westerhoff, U., Kurbach, K., Lienesch, F. & Kurrat, M. Analysis of Lithium-Ion Battery Models Based on Electrochemical Impedance Spectroscopy. Energy Technol. 4, 1620–1630 (2016).*
+[[Analysis of Li-Ion Battery Models based on Electrochemical Impedance Spectroscopy.pdf]]
 ###### What does the paper do?
 - Presents and evaluates equivalent circuit models based on accuracy (based on difference between simulated and measured impedance spectra) and parameterization time.
 - Impedance spectra measured at different states of
 	- Charge
 	- Health
 	- Temperature
-- Parameters extracted using least-squares and the [Levenbery-Marquardt](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm) algorithm.
-###### Results
-- 2 RC + 1 R element sufficient for lower dynamics.
-- 5 RC or a constant phase element promising for larger dynamics or diagnostics.
+- Parameters extracted using least-squares and the[ Levenberg-Marquardt]([Levenberg–Marquardt algorithm - Wikipedia](https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm)) algorithm.
+##### Introduction
+- Basic structure of battery has to be known.
+- Can use an "each layer in series" approach, where each layer of the cell is represented by an equivalent circuit.
+- OR use the density function of the distribution of relaxation times (DRT) to determine the optimal equivalent circuit configuration (Number of RC elements required).
+	- Simplified version: Find minima, maxima and inflection points in the Nyquist plot.
+##### Modelling
+- You only need resistors, inductors, capacitors to represent the behaviour.
+- Most battery systems can already be described with sufficient accuracy using these models #todo read 13-15. what is meant by battery system.
+- If you want to add dependencies for (below) -> Use "Constant Phase Elements"
+	- State of charge
+	- Temperature
+	- State of health
+###### Constant-Phase Elements
+- Accounts for real electrode plate behaviour. Diffusion is highly dependent on particle size distribution.
+- Diffusion is a slow process -> Warburg element used.
+- For diffusion: Impedance spectrum Nyquist extends with 45 degree slope.
+###### Parameter Estimation
+- #todo read.
+###### EIS
+- >20kHz measurement setup has significant inductive effect.
+- 1k-10mHz sees:
+	- Charge-transport process in the electrolyte, SEI interphase, and active material (incl anode, cathode)
+##### Results
+- 1 RC element sufficient for lower dynamics. Charge-transfer resistance, state of charge and state of health.
+- 2 elements can represent the range of diffusion processes.
+- 3 allows accurate impedance spectrum analysis.
+- 5 RC or a constant phase element promising for larger dynamics or diagnostics. This also requires significantly more iterations to determine the parameters. 1RCPE is better as yields similar results for far fewer iterations.
+#todo read the rest
+##### Conclusions
 #todo read the rest
 
 ## Best practices for incremental capacity analysis.
