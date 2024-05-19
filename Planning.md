@@ -44,6 +44,11 @@ I think we can conclude that this objective is not possible in our time frame. '
 # Questions/ topics for next team meeting:
 
 See above, also:
+silly questions:
+- How did they calculate capacity over cycles (i.e. which current data did they use to calculate capacity)?
+- Is there voltage data for smooth charging and discharging, i.e. that one would use for ICA
+- How do you actually find dQ/dV
+
 RE EIS
 I (Amy) am super confused about why finding an ECM with parameters fit with EIS data is useful. All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
 
