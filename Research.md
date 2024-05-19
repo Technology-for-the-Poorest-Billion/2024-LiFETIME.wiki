@@ -142,3 +142,15 @@ A talk and GitHub link for this group:
 https://youtu.be/_lkkm3CHuJA?si=D884nAByqnKl3JT3
 https://github.com/rochan17/degradation-patterns-of-lithium-ion-batteries-from-impedance-spectroscopy
 
+## ECM fitting for EIS
+
+Zahner Analysis:
+https://www.youtube.com/watch?v=407s6ySDBZk
+
+PSTrace:
+https://www.youtube.com/watch?v=KQzp3lPMSxg
+
+How different components contribute to the impedance spectrum:
+From 15 minutes
+https://www.youtube.com/watch?v=kexDd0kFAK8
+
