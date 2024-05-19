@@ -22,7 +22,7 @@ Thu 6th: Documentation Deadline.
 - We need a clearer plan of how to get from where we are now to a model
 - We need a clear plan of what we exactly we want to discuss with LiFETIME on Monday, and what we can show them
 - Lara and Alexandre like our contingency plan, and they think it is more realistic and achievable
-> - Especially fond of the second point to provide analysis and visualisation of their data
+> - She was especially fond of the second point to provide analysis and visualisation of their data
 > - From there we could provide recommendations for future research, alongside documentation
 
 The second objective they gave us was:
