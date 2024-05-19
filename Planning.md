@@ -25,6 +25,10 @@ Thu 6th: Documentation Deadline.
 > - Especially fond of the second point to provide analysis and visualisation of their data
 > - From there we could provide recommendations for future research, alongside documentation
 
+The second objective they gave us was:
+**Objective Two:** Building on the knowledge gained from literature, develop a model suitable for practical analysis of real-world cells. The goal here is to produce a model which captures the complexity of Li-Ion cells well enough for sufficiently accurate modelling (you will need to decide what ‘sufficient’ means), without being so complex that it’s either highly specific to one cell, or impractical to measure/infer parameters from a cell. This could be achieved by replicating/combining elements of models from literature or developing a novel model. 
+
+I think we can conclude that this objective is not possible in our time frame. 'Without being so complex that it’s either highly specific to one cell', the EIS plots differ SO much between different cell types. My instinct from seeing the plots is that the inaccuracy would be unacceptable if we tried to fit a single ECM to both the NX and SG battery types. Is it even possible to have a model that would work for different types of batteries? Has it been done before? Maybe if we had a huge amount of data from all cell types and performed ML, but for any level of accuracy without a deep learning methods, this does not seem remotely feasible.
 
 ### We need to:
 - Understand the problem better
