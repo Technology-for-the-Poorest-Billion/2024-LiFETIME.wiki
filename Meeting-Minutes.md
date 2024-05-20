@@ -39,7 +39,8 @@ GP, PyBamm
 - The 2401 marked tests are all performed on batteries that have previously been tested in the 2108 test, does this mean that cycle 20 is actually cycle X+20, where X is the number of cycles the battery is put through in the 2108 test?
 - However, when tested there was a big jump from the last cycle of the 2108 test to the first cycle of 2401, so does this mean there was degradation between the two dates?
 - The EIS test is performed twice for each cycle, why is this done? Interesting tests for the same cycle so far apart for the SG batteries?
-- How did they calculate capacity over cycles (i.e. which current data did they use to calculate capacity)?
+- How did you guys calculate capacity over cycles (i.e. which current data did you use to calculate capacity)?
+> - mAh vs Wh for capacity...
 > - Current for each cycle looks different
 > - Will the cycling pattern affect the EIS?
 - Is there voltage data for smooth charging and discharging, i.e. that one would use for ICA
@@ -47,16 +48,16 @@ GP, PyBamm
 - Do you have any documentation of the work you did before - is the code you used to process the Oxford data available online?
 
 **RE EIS**
-I (Amy) am super confused about why finding an ECM with parameters fit with EIS data is useful. All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
+- What do you do with the ECM once you've found it and fit its parameters using the EIS? 
+- I understand that it gives a physical insight, with different components representing different parts of the cell. 
+- The parameters of the ECM are non-static? EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
+- All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
 
-Is ECM just to generate data? What do you do with the ECM? I understand that it gives a physical insight, with different components representing different parts of the cell. Is the ECM static? EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
+_**Objective Two:** Building on the knowledge gained from literature, develop a model suitable for practical analysis of real-world cells. The goal here is to produce a model which captures the complexity of Li-Ion cells well enough for sufficiently accurate modelling (you will need to decide what ‘sufficient’ means), without being so complex that it’s either highly specific to one cell, or impractical to measure/infer parameters from a cell. This could be achieved by replicating/combining elements of models from literature or developing a novel model._
 
-**The second objective we were given was:**
-**Objective Two:** Building on the knowledge gained from literature, develop a model suitable for practical analysis of real-world cells. The goal here is to produce a model which captures the complexity of Li-Ion cells well enough for sufficiently accurate modelling (you will need to decide what ‘sufficient’ means), without being so complex that it’s either highly specific to one cell, or impractical to measure/infer parameters from a cell. This could be achieved by replicating/combining elements of models from literature or developing a novel model. 
-
-I think we can conclude that this objective is not possible in our time frame. 'Without being so complex that it’s either highly specific to one cell', the EIS plots differ SO much between different cell types. My instinct from seeing the plots is that the inaccuracy would be unacceptable if we tried to fit a single ECM to both the NX and SG battery types. Is it even possible to have a model that would work for different types of batteries? Has it been done before? Maybe if we had a huge amount of data from all cell types and performed ML, but for any level of accuracy without a deep learning methods, this does not seem remotely feasible.
-
-What would be achievable is finding an ECM for one of the battery types, and finding the error when it is applied to other battery types. 
+- I think we can conclude that this objective is not possible in our time frame. 
+- 'Without being so complex that it’s either highly specific to one cell', the EIS plots differ SO much between different cell types. My instinct from seeing the plots is that the inaccuracy would be unacceptable if we tried to fit a single ECM to both the NX and SG battery types. 
+- What would be achievable is finding an ECM for one of the battery types, and finding the error when it is applied to other battery types.
 
 ### We gave an initial proposal on Thursday, during which we proposed these ideas for a contingency plan:
 -   Replicate existing study on new dataset.
