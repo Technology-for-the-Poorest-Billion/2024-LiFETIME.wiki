@@ -34,12 +34,17 @@ GP, PyBamm
 - We gave our initial proposal to Alexandre
 
 ### What we are now stuck on:
-**Silly questions:**
+**Questions RE data:**
+- If the cell has the date 2108, it was EIS test was performed at 4 points: in cycle 1, 52, 103 and 154. If it has the date(?) 2401 then EIS was performed once at cycle 1, except for the two SG batteries which were tested on cycle 20.
+- The 2401 marked tests are all performed on batteries that have previously been tested in the 2108 test, does this mean that cycle 20 is actually cycle X+20, where X is the number of cycles the battery is put through in the 2108 test?
+- However, when tested there was a big jump from the last cycle of the 2108 test to the first cycle of 2401, so does this mean there was degradation between the two dates?
+- The EIS test is performed twice for each cycle, why is this done? Interesting tests for the same cycle so far apart for the SG batteries?
 - How did they calculate capacity over cycles (i.e. which current data did they use to calculate capacity)?
 > - Current for each cycle looks different
+> - Will the cycling pattern affect the EIS?
 - Is there voltage data for smooth charging and discharging, i.e. that one would use for ICA
 - How do you actually find dQ/dV
-- Is the code you used to process the Oxford data available online?
+- Do you have any documentation of the work you did before - is the code you used to process the Oxford data available online?
 
 **RE EIS**
 I (Amy) am super confused about why finding an ECM with parameters fit with EIS data is useful. All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
