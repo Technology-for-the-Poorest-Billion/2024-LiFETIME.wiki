@@ -33,7 +33,7 @@ GP, PyBamm
 - I plotted the cycle data
 - We gave our initial proposal to Alexandre
 
-### What we are now stuck:
+### What we are now stuck on:
 **Silly questions:**
 - How did they calculate capacity over cycles (i.e. which current data did they use to calculate capacity)?
 > - Current for each cycle looks different
