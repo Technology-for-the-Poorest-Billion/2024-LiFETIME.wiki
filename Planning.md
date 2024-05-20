@@ -46,6 +46,7 @@ I think we can conclude that this objective is not possible in our time frame. '
 See above, also:
 silly questions:
 - How did they calculate capacity over cycles (i.e. which current data did they use to calculate capacity)?
+> - Current for each cycle looks different
 - Is there voltage data for smooth charging and discharging, i.e. that one would use for ICA
 - How do you actually find dQ/dV
 
