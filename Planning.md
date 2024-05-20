@@ -53,4 +53,4 @@ silly questions:
 RE EIS
 I (Amy) am super confused about why finding an ECM with parameters fit with EIS data is useful. All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
 
-What do you do with the ECM? I understand that it gives a physical insight, with different components representing different parts of the cell. Is the ECM static? EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
+Is ECM just to generate data? What do you do with the ECM? I understand that it gives a physical insight, with different components representing different parts of the cell. Is the ECM static? EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
