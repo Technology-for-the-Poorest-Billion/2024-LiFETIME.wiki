@@ -29,29 +29,46 @@ GP, PyBamm
 
 ### Our progress
 - We have plotted the EIS data
-- I interpolated the data to generate a full dataset with EIS data for every cycle for the NX battery
+- I interpolated the data to generate a full dataset with EIS data for every cycle for the NX battery (Linear Interpolation)
 - I plotted the cycle data
 - We gave our initial proposal to Alexandre
 
 ### What we are now stuck on:
 **Questions RE data:**
 - If the cell has the date 2108, it was EIS test was performed at 4 points: in cycle 1, 52, 103 and 154. If it has the date(?) 2401 then EIS was performed once at cycle 1, except for the two SG batteries which were tested on cycle 20.
+**Does the date convention work as we thought?** Probably. **Is the Jan test in the following year?** Probably. Robert to check. **Is Amy's theory about the SG cell being aged correct?** Robert suspects natural degradation from being left at or close to fully charged. 
+
 - The 2401 marked tests are all performed on batteries that have previously been tested in the 2108 test, does this mean that cycle 20 is actually cycle X+20, where X is the number of cycles the battery is put through in the 2108 test?
+
 - However, when tested there was a big jump from the last cycle of the 2108 test to the first cycle of 2401, so does this mean there was degradation between the two dates?
+
 - The EIS test is performed twice for each cycle, why is this done? Interesting tests for the same cycle so far apart for the SG batteries?
+**Answer:** It's a frequency sweep downwards both times. Is this possibly due to the larger degradation seen per cycle or is it due to noise in doing the same reading twice EIS. ~10% difference between cycles, which is fairly substantial. The time difference between the cycles would perhaps indicate that one EIS cycle was performed on the charge, whilst the other was performed on the discharge. If this is true, then the level of charge needs to be taken into account as well as the state of health. What was the state of charge when these tests were performed? Charge to 33, EIS, 66, EIS, 100 EIS and do the same on discharge. How do we know which item corresponds to which test? Nick may need to advise on this. 
+
 - How did you guys calculate capacity over cycles (i.e. which current data did you use to calculate capacity)?
 > - mAh vs Wh for capacity...
 > - Current for each cycle looks different
 > - Will the cycling pattern affect the EIS?
+**Answer** There's no reason not to use Wh as a more realistic standard. It's just convention that Ah is used. Integrate the discharge cycle only due to charging losses.
+
 - Is there voltage data for smooth charging and discharging, i.e. that one would use for ICA
+
 - How do you actually find dQ/dV
+
 - Do you have any documentation of the work you did before - is the code you used to process the Oxford data available online?
+
+- Where is the code they used?
+**Answer** Robert will check whether code needs to be kept private. Is likely to be kept open source. We will be sent the source code used in the original project.
 
 **RE EIS**
 - What do you do with the ECM once you've found it and fit its parameters using the EIS? 
 - I understand that it gives a physical insight, with different components representing different parts of the cell. 
 - The parameters of the ECM are non-static? EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
 - All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
+**Answer:** So what do we do once we have the ECM parameters? Some have used deep-learning, but how do we do this without. The model is constant for a given chemistry, but the parameters will change as the battery ages.
+One use of the ECM is to generate more cycling data synthetically. 1. Unknown cell -> 2. Run EIS -> 3. Infer your ECM model parameters -> 4. Repeat this after a cycle and see how its degraded.
+Model holds a dataset of EIS curves and ECMs. One EIS test is taken from the cell and its features can be related to the degradation modes.
+Ie. if modes of degradation can be identified this can be a simple assessment of future cell life (ie is it failing suddenly or gradually)? + add where it is in its lifetime. "10-point health check". Could a classifier be used for this? "70% chance of anode degradation". % deviation from an ideal ECM is another idea.
 
 _**Objective Two:** Building on the knowledge gained from literature, develop a model suitable for practical analysis of real-world cells. The goal here is to produce a model which captures the complexity of Li-Ion cells well enough for sufficiently accurate modelling (you will need to decide what ‘sufficient’ means), without being so complex that it’s either highly specific to one cell, or impractical to measure/infer parameters from a cell. This could be achieved by replicating/combining elements of models from literature or developing a novel model._
 
@@ -71,5 +88,9 @@ _**Objective Two:** Building on the knowledge gained from literature, develop a 
 - Lara and Alexandre they think our contingency plan is more realistic and achievable
 > - Lara was especially fond of the second point to provide analysis and visualisation of their data
 > - From there we could provide recommendations for future research, alongside documentation
+**Answer:** Everything we have mentioned would be useful, as opposed to "busy work"/for the sake of it, as LiFELINE haven't had time to analyse the data themselves. Any insights or research that can be provided would be greatly appreciated. Even a non=functional model that proves an approach is incorrect. Replicating an existing process is a pretty promising idea as would avoid "reinventing the wheel". Find a paper that gives a solid methodology. This would give an insight into how replicable other's results are on a new dataset, as Robert notes that most of the existing research is overly specific to the dataset that they have studied. 
 
-
+### Goals
+- Try a method on a small realistic dataset if we have time, but otherwise ignore the non-ideal cycling behaviour that real cells are subjected to. 
+- Applicability of a general ECM? -> Fit to one, see if it works on another and cut the 2nd cell chemistry from the project if we can't make it work. This is still useful to them as it would affect their hardware design. EIS is more difficult from the hardware design.
+- Regarding general goals "Be guided by what is most practical - whatever's (generally) useful is useful for us".
