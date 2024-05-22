@@ -40,7 +40,7 @@ I think we can conclude that this objective is not possible in our time frame. '
 
 # New plan outline following meeting on 20/05/2023
 ## This is a rough order of priority, so our contingency plan would be to just complete the first few items on the list
-1. Clean, process and visualise the EIS data. 
+1. Clean, process and visualise the EIS data. `DONE`
 1. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
 1. Get a good picture of how each ECM component links to a physical aspect of the cell through literature review. Document this well.
 1. Have a go at fitting the parameters of the ECM for a single SOC, cycle number and battery type
