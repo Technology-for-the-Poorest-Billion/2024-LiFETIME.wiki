@@ -3,9 +3,6 @@ Wednesday 15th: 1st Meeting with LiFETIME
 Thursday 16th: Proposal Presentation
 Monday 20th: 2nd Meeting with LiFETIME
 (Deliverable) Thursday 23rd: Interim Presentation (including complete process proposal, model & data choice + data processing)
-Monday 27th: Have a functional model ready.
-- Validate model.
-- Visualise the model.
 Tue 4th: Final Presentation
 Thu 6th: Documentation Deadline.
 
@@ -41,16 +38,14 @@ I think we can conclude that this objective is not possible in our time frame. '
 - Define our own objectives more precisely, our approach, division of work
 - Plan our time… Gantt chart? We'll need a much clearer picture of the sub-tasks, and who is going to focus on what
 
-# Questions/ topics for next team meeting:
+# New plan outline following meeting on 20/05/2023
+## This is a rough order of priority, so our contingency plan would be to just complete the first few items on the list
+1. Clean, process and visualise the EIS data. 
+1. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
+2. Get a good picture of how each ECM component links to a physical aspect of the cell through literature review. Document this well.
+3. Have a go at fitting the parameters of the ECM for a single SOC, cycle number and battery type
+4. Investigate whether the ECM is valid for the other battery types, find the error quantitively 
+5. Investigate how the parameters change with SOC and cycle number
+6. 
 
-See above, also:
-silly questions:
-- How did they calculate capacity over cycles (i.e. which current data did they use to calculate capacity)?
-> - Current for each cycle looks different
-- Is there voltage data for smooth charging and discharging, i.e. that one would use for ICA
-- How do you actually find dQ/dV
 
-RE EIS
-I (Amy) am super confused about why finding an ECM with parameters fit with EIS data is useful. All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
-
-Is ECM just to generate data? What do you do with the ECM? I understand that it gives a physical insight, with different components representing different parts of the cell. Is the ECM static? EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
