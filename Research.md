@@ -154,3 +154,41 @@ How different components contribute to the impedance spectrum:
 From 15 minutes
 https://www.youtube.com/watch?v=kexDd0kFAK8
 
+# Microsoft BatteryML
+## 3.2 Feature Engineering
+This section of the paper outlines useful degradation features.
+###### Within-cycle features:
+- *QdLinear* is a linear interpolation of the capacity-voltage curve in discharge cycles.
+- *Coulombic Efficiency* is how efficiently a battery releases its stored energy. (Charge/Discharge capacity)
+- *Internal Resistance*
+###### Bewteen-cycle features:
+(copied from the paper)
+- *Variance* of the difference of QdLinear curves. (Severson et Al 2019) outlines how this indicates battery degradation speed. - comment: This is useful for training, but how practical is this metric for testing as we can't capture it in a single cycle.
+- *Capacity decay dynamics* is the slope of capacity decay curve fitted in early cycles.
+- *Average charging time*, which reflects the irreversible structural changes within the battery,
+such as lithium plating and the growth of the SEI layer.
+- *Temperature dynamics*, which indicates the intensity of the electrochemical reactions occurring within the battery.
+- *Minimal internal resistance*, reflecting the upper bound of battery health state
+
+## C.1 Remaining Useful Life Prediction
+- Table 2
+- Dummy Regressor - Baseline using the mean of the training label for prediction.
+- Variance, Discharge and Full models - Linear regression based on hand-selected features.
+  - Variance model ony considers the variance of the [QdLinear](#32-feature-engineering) curve. (Linear interpolation of the capacity-voltage curve vs cycle count.)
+
+## C.2 State of Health Estimation
+- Reference performance test used to standardise test conditions.
+- There is a disparity between these test conditions and real-world workloads.
+- They define SOH as the ratio of the battery's maximum discharge to nominal capacity per cycle.
+- As degradation progresses variances in charging distribution increase.
+- Tree-based models perform great across many datasets.
+- Deep learning yet to surpass traditional methods for SOH estimation.
+- There's a contradiction in current battery research. SOH has to be based off of standardised workloads, yet is applied to wildly varying real-world cases.
+## C.3 State of Charge Estimation
+- SOC = SOC(SOH, discharge capacity)
+- In their tests, they use a realistic workload for SOC.
+- They extract current, voltage, time, charge and discharge capacity curves from preceding cycles.
+- Tree models also perform best in this task.
+- Linear still performs better than ML.
+# D Ablation Study
+> *Ablation* is the process of removing components from an AI system or model to understand what that component contributes.
