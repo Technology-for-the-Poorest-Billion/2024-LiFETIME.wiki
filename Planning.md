@@ -49,6 +49,17 @@ I think we can conclude that this objective is not possible in our time frame. '
 1. Develop an algorithm that takes an EIS spectrum, fits the parameters of the ECM found earlier, and returns the error between the expected parameters and the actual parameters. Use the research on the physical link between ECM components and cell components to output an indication of what areas of the cell have unusual readings and therefore may be degrading, and to what extent. This may be tricky without any data for this, so we might need to find some online or create some.
 1. Investigate whether it is possible to estimate current capacity of a cell from a single EIS reading, by finding the ECM and virtually cycling the model, producing a curve, and calculating capacity from that. This could be really powerful if possible, but would require strong understanding of how the model parameters change as the cell charges/discharges.
 
+### Thoughts and next steps from initial ECM work in ECM_analysis.ipynb
+
+impedance.py is very streamlined, but its very slow for complex circuit models. Unless there's a way to speed it up, it probably won't be the best option to use.
+
+**To do:**
+- Do more research on ECMs, and gather a selection to try
+- Look into ways of speeding up impedance or look into writing own piece of code to do what it does
+- Consider making a function that iterates through lots of ECMs and outputs the best one, might not be worth the time
+- Compare MSEs for different ECMs
+- Document findings
+- Determine the physical link between equivalent circuit components and battery components
 
  
 
