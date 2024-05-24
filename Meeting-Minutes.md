@@ -1,44 +1,46 @@
-## 12/05/2024 - Meeting with Joe, Amy, Nicholas and Robert
+## 12/05/2024
+##### Attendees:
+Cambridge University: Amy Gibbon, Joseph Garvey 
+LiFETIME: Nicolas Spiesshofer, Robert Petrie
 
-### Work the team has already done:
-- Took open source data and performed ICA 
-- Took the derivative wrt to voltage, smoothed noise with a Gaussian filter
-- They found a clear relationship between ICA curve peak value and peak position when plotted against SOH
-- GP model was applied and found that predictions had very low mean error
+##### What has LiFETIME already done?
+- Performed ICA on the open-source Oxford dataset.
+  - Noise smoothed with a Gaussian filter.
+- There was a clear relationship between the position and value of the ICA/SoH curve.
+- GP model was applied -> predictions had very low mean error
 
-### Data:
-- Current from constant voltage test
-- 1st without temp control (july), 2nd and 3rd have temp control
-- LiCO 20 cycles
-- LiFeP 50 cycles
+##### Data:
+- 1st tests (July) conducted without temperature control. Subsequent tests had temp. control.
+- LiCO cells cycled 20 times.
+- LiFeP cells cycled 50 times.
 
-Rob wants a model with clear physical relation, but simple
-We need to focus on feasibility when looking at the literature: what data did they use and do we have that data
+##### Discussing a path forward:
+- Rob wants a model with clear physical relation, but that is simple.
+We need to focus on feasibility when looking at the literature; What data did they use and do we have that data?
+- Benefits of EIS vs ICA? Unknown.
+- Assume something like off grid energy storage for future use case
 
-EIS vs ICA
-
-EIS
-Physical vs unphysical data driven approach
-
-Assume something like off grid energy storage for future use case
-
-Python packages:
+##### Python packages to consider:
 GP, PyBamm
 
-## 20/05/2024 - Meeting with Joe, Amy, Nicholas and Robert
+## 20/05/2024
+Cambridge University: Amy Gibbon, Joseph Garvey 
+LiFETIME: Nicolas Spiesshofer, Robert Petrie
 
-### Our progress
-- We have plotted the EIS data
-- I interpolated the data to generate a full dataset with EIS data for every cycle for the NX battery (Linear Interpolation)
-- I plotted the cycle data
+##### Our progress
+- We have plotted the EIS data.
+- Amy interpolated the data to generate a full dataset with EIS data for every cycle for the NX battery (Linear Interpolation)
+- Amy plotted the cycle data
 - We gave our initial proposal to Alexandre
 
-### What we are now stuck on:
-**Questions RE data:**
-- Do 2108, 2401, 3107 refer to dates? If yes, which year are they in (is the January date after August?). The 2401 marked tests are all performed on batteries that have also been tested in the 2108 test, does this mean that cycle 1 from 2401 is actually cycle X+1, where X is the total number of cycles the battery is put through in the 2108 test? When looked at the NX001 data we found that there was a big jump from the last cycle of the 2108 test to the first cycle of 2401, so does this mean there was degradation between the two dates? 
-**Does the date convention work as we thought?** Probably. **Is the Jan test in the following year?** Probably. `Robert to check.` **Is Amy's theory about the SG cell being aged correct?** Robert suspects natural degradation from being left at or close to fully charged. 
+##### What we are now stuck on:
+- ***Do 2108, 2401, 3107 refer to dates? If yes, which year are they in (is the January date after August?).*** The 2401 marked tests are all performed on batteries that have also been tested in the 2108 test, does this mean that cycle 1 from 2401 is actually cycle X+1, where X is the total number of cycles the battery is put through in the 2108 test? When looked at the NX001 data we found that there was a big jump from the last cycle of the 2108 test to the first cycle of 2401, so does this mean there was degradation between the two dates? 
+  - **Does the date convention work as we thought?** Probably. 
+  - **Is the Jan test in the following year?** Probably. `Robert to check.` 
+  - **Is Amy's theory about the SG cell being aged correct?** Robert suspects natural degradation from being left at or close to fully charged. 
 
-- The EIS test is performed twice for each cycle, why is this done? Interesting tests for the same cycle so far apart for the SG batteries?
+- ***The EIS test is performed twice for each cycle - why?*** (Didn't get answered)
+- It was remarked that it was interesting that the tests for the same cycle were so far apart for the SG batteries.
 **Answer:** It's a frequency sweep downwards both times. Is this possibly due to the larger degradation seen per cycle or is it due to noise in doing the same reading twice EIS. ~10% difference between cycles, which is fairly substantial. The time difference (order of hours) between the cycles would perhaps indicate that one EIS cycle was performed on the charge, whilst the other was performed on the discharge. If this is true, then the level of charge needs to be taken into account as well as the state of health. What was the state of charge when these tests were performed? Charge to 33, EIS, 66, EIS, 100 EIS and do the same on discharge. How do we know which item corresponds to which test? Nick may need to advise on this. 
 
 - How did you guys calculate capacity over cycles (i.e. which current data did you use to calculate capacity)?
@@ -89,3 +91,10 @@ _**Objective Two:** Building on the knowledge gained from literature, develop a 
 - Try a method on a small realistic dataset if we have time, but otherwise ignore the non-ideal cycling behaviour that real cells are subjected to. 
 - Applicability of a general ECM? -> Fit to one, see if it works on another and cut the 2nd cell chemistry from the project if we can't make it work. This is still useful to them as it would affect their hardware design. EIS is more difficult from the hardware design.
 - Regarding general goals "Be guided by what is most practical - whatever's (generally) useful is useful for us".
+___
+# 24/05/24
+**Attendees:** Cambridge University: Amy Gibbon, Joseph Garvey
+LiFETIME: Nicolas Spiesshofer, Alec Sargood, Robert Petrie
+
+##### Agenda:
+##### Tasks:
