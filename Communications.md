@@ -1,4 +1,4 @@
-## 12/05/2024
+## Meeting 12/05/2024
 ##### Attendees:
 Cambridge University: Amy Gibbon, Joseph Garvey 
 LiFETIME: Nicolas Spiesshofer, Robert Petrie
@@ -23,7 +23,15 @@ We need to focus on feasibility when looking at the literature; What data did th
 ##### Python packages to consider:
 GP, PyBamm
 ___
-## 20/05/2024
+## Email 14/05/2024
+- Nicolas shares dataset via onedrive.
+- Naming scheme:
+  - RS: Lithium iron phosphate chemistry (RS Pro)
+  - NX: Lithium iron phosphate chemistry (Enix)
+  - SG: Lithium cobalt oxide chemistry (Samsung)
+  - "So, SG004 is the Samsung battery, battery ID 4 that we tested."
+___
+## Meeting 20/05/2024
 ##### Attendees:
 Cambridge University: Amy Gibbon, Joseph Garvey 
 LiFETIME: Robert Petrie
@@ -92,7 +100,22 @@ Lara and Alexandre they think our contingency plan is more realistic and achieva
 - Applicability of a general ECM? -> Fit to one, see if it works on another and cut the 2nd cell chemistry from the project if we can't make it work. This is still useful to them as it would affect their hardware design. EIS is more difficult from the hardware design.
 - Regarding general goals "Be guided by what is most practical - whatever's (generally) useful is useful for us".
 ___
-# 24/05/24
+# Emails 20/05/24-22/05/24
+- Amy asks for clarification regarding testing timeline, EIS testing procedure and previous code.The idea of generating synthetic ECM data is proposed, enabling both current capacity and degradation modes to be estimated from a single EIS reading.
+- Nicolas clarifies:
+  - January tests took place in 2024, July and August in 2023.
+  - Thus, the true cycle number for the January tests needs to account for the tests conducted the previous year.
+  - EIS process: 
+    - Cell fully discharged.
+    - Charged to 33%
+    - EIS measurement taken.
+    - Charged to 66%
+    - EIS Measurement taken.
+  - EIS characteristics differed across states of charge.
+  - Code they used should be on their Github.
+- Rob notes that Amy's idea should take into account that the model parameters will change as the cell discharges.
+___
+# Meeting 24/05/24
 ##### Attendees:
 Cambridge University: Amy Gibbon, Joseph Garvey 
 LiFETIME: Nicolas Spiesshofer, Alec Sargood, Robert Petrie
