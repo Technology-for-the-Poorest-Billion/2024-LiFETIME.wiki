@@ -22,7 +22,7 @@ We need to focus on feasibility when looking at the literature; What data did th
 
 ##### Python packages to consider:
 GP, PyBamm
-
+___
 ## 20/05/2024
 ##### Attendees:
 Cambridge University: Amy Gibbon, Joseph Garvey 
@@ -41,27 +41,29 @@ LiFETIME: Robert Petrie
   - **Is Amy's theory about the SG cell being aged correct?** Robert suspects natural degradation from being left at or close to fully charged. 
 
 - ***The EIS test is performed twice for each cycle - why?*** (Didn't get answered)
-- It was remarked that it was interesting that the tests for the same cycle were so far apart for the SG batteries.
-**Answer:** It's a frequency sweep downwards both times. Is this possibly due to the larger degradation seen per cycle or is it due to noise in doing the same reading twice EIS. ~10% difference between cycles, which is fairly substantial. The time difference (order of hours) between the cycles would perhaps indicate that one EIS cycle was performed on the charge, whilst the other was performed on the discharge. If this is true, then the level of charge needs to be taken into account as well as the state of health. What was the state of charge when these tests were performed? Charge to 33, EIS, 66, EIS, 100 EIS and do the same on discharge. How do we know which item corresponds to which test? Nick may need to advise on this. 
+  - **Answer:** It's a frequency sweep downwards both times. 
+Is this possibly due to the larger degradation seen per cycle or is it due to noise in doing the same reading twice EIS. ~10% difference between cycles, which is fairly substantial. The time difference (order of hours) between the cycles would perhaps indicate that one EIS cycle was performed on the charge, whilst the other was performed on the discharge. If this is true, then the level of charge needs to be taken into account as well as the state of health. What was the state of charge when these tests were performed? Charge to 33, EIS, 66, EIS, 100 EIS and do the same on discharge. How do we know which item corresponds to which test? Nick may need to advise on this. It was interesting that the tests for the same cycle were so far apart for the SG batteries.
 
-- How did you guys calculate capacity over cycles (i.e. which current data did you use to calculate capacity)?
-> - mAh vs Wh for capacity...
-> - Current for each cycle looks different
-> - Will the cycling pattern affect the EIS?
+- **How did you guys calculate capacity over cycles (i.e. which current data did you use to calculate capacity)?**
+  - mAh vs Wh for capacity...
+  - Current for each cycle looks different
+  - Will the cycling pattern affect the EIS?
 **Answer** There's no reason not to use Wh as a more realistic standard. It's just convention that Ah is used. Integrate the discharge cycle only due to charging losses.
+- **Do you have any documentation of the work you did before - is the code you used to process the Oxford data available online?**
+  - **Answer** Robert will check whether code needs to be kept private. Is likely to be kept open source. We will be sent the source code used in the original project.
 
-- Do you have any documentation of the work you did before - is the code you used to process the Oxford data available online?
-
-- Where is the code they used?
-**Answer** Robert will check whether code needs to be kept private. Is likely to be kept open source. We will be sent the source code used in the original project.
-
-**RE EIS**
-- What do you do with the ECM once you've found it and fit its parameters using the EIS? 
-- I understand that it gives a physical insight, with different components representing different parts of the cell. 
-- The parameters of the ECM are non-static? EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
-- All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
-**Answer:** So what do we do once we have the ECM parameters? Some have used deep-learning, but how do we do this without. The model is constant for a given chemistry, but the parameters will change as the battery ages.
-One use of the ECM is to generate more cycling data synthetically - ie. once you have the parameters you can run the ECM in a simulation and take readings. 1. Unknown cell -> 2. Run EIS -> 3. Infer your ECM model parameters -> 4. Repeat this after a cycle and see how its degraded.
+- **What do you do with the ECM once you've found it and fit its parameters using the EIS?**
+  - The parameters of the ECM are non-static. i.e EIS changes with cycle number, so surely then the ECM would have to change with cycle number too?
+- (Amy) All I can find about getting from EIS to SOH is through machine learning. In particular, I found that Long Short-Term Memory (LSTM) architecture is often used to predict the degradation curve of a cell on the basis of the EIS measurement. 
+  
+**So what do we do once we have the ECM parameters? Some have used deep-learning, but how do we do this without. The model is constant for a given chemistry, but the parameters will change as the battery ages.**
+One use of the ECM is to generate more cycling data synthetically - ie. once you have the parameters you can run the ECM in a simulation and take readings. 
+1. Unknown cell 
+2. Run EIS
+3. Infer your ECM model parameters
+4. Repeat this after a cycle and see how its degraded.
+  
+**Potential Method**
 Model holds a dataset of EIS curves and ECMs. One EIS test is taken from the cell and its features can be related to the degradation modes via the ECM, since the components of the ECM represent physical aspects of the cell. We would be able to see the percentage deviation from an ideal parameters of an ideal ECM, and our model would output whether this is significant, and what it means in terms of degradation modes. Ie. if modes of degradation can be identified this can be a simple assessment of future cell life (ie is it failing suddenly or gradually)? + add where it is in its lifetime. "10-point health check". Could a classifier be used for this? "70% chance of anode degradation". 
 
 _**Objective Two:** Building on the knowledge gained from literature, develop a model suitable for practical analysis of real-world cells. The goal here is to produce a model which captures the complexity of Li-Ion cells well enough for sufficiently accurate modelling (you will need to decide what ‘sufficient’ means), without being so complex that it’s either highly specific to one cell, or impractical to measure/infer parameters from a cell. This could be achieved by replicating/combining elements of models from literature or developing a novel model._
@@ -70,21 +72,22 @@ _**Objective Two:** Building on the knowledge gained from literature, develop a 
 - 'Without being so complex that it’s either highly specific to one cell', the EIS plots differ SO much between different cell types. My instinct from seeing the plots is that the inaccuracy would be unacceptable if we tried to fit a single ECM to both the NX and SG battery types. 
 - What would be achievable is finding an ECM for one of the battery types, and finding the error when it is applied to other battery types.
 
-### We gave an initial proposal on Thursday, during which we proposed these ideas for a contingency plan:
+##### Feedback from Initial Prosposal
+###### Potential Objectives
 -   Replicate existing study on new dataset.
 -   Provide analysis and visualisation of LiFETIME data.
 -   Provide recommendations for future research based on literature review.
 -   Provide comprehensive, open-source documentation of work completed, with particular attention paid to pitfalls.
 
-### We got these comments:
-- Our contingency plan was more fleshed out than our actual project proposal
-> - We felt this was true, because our project proposal was still vague, which a symptom of us not really knowing what we are going to do
-- Lara and Alexandre they think our contingency plan is more realistic and achievable
-> - Lara was especially fond of the second point to provide analysis and visualisation of their data
-> - From there we could provide recommendations for future research, alongside documentation
-**Answer:** Everything we have mentioned would be useful, as opposed to "busy work"/for the sake of it, as LiFELINE haven't had time to analyse the data themselves. Any insights or research that can be provided would be greatly appreciated. Even a non-functional model that proves an approach is incorrect is still useful. Replicating an existing process is a pretty promising idea as would avoid "reinventing the wheel". Find a paper that gives a solid methodology. This would give an insight into how replicable other's results are on a new dataset, as Robert notes that most of the existing research is overly specific to the dataset that they have studied. 
+**It was felt that our continegency plan was more fleshed out than our actual project proposal.**
+- We agreed with this -> Our project proposal was still vague, which is a symptom of us not really knowing what we are going to do
+Lara and Alexandre they think our contingency plan is more realistic and achievable.
+- Lara was especially fond of the second point to provide analysis and visualisation of their data
+- From there we could provide recommendations for future research, alongside documentation
 
-### Goals
+**Feedback from Robert:** Everything we have mentioned would be useful, as opposed to "busy work"/for the sake of it, as LiFELINE haven't had time to analyse the data themselves. Any insights or research that can be provided would be greatly appreciated. Even a non-functional model that proves an approach is incorrect is still useful. Replicating an existing process is a pretty promising idea as would avoid "reinventing the wheel". Find a paper that gives a solid methodology. This would give an insight into how replicable other's results are on a new dataset, as Robert notes that most of the existing research is overly specific to the dataset that they have studied. 
+
+### Goals / Action Items
 - Try a method on a small realistic dataset if we have time, but otherwise ignore the non-ideal cycling behaviour that real cells are subjected to. 
 - Applicability of a general ECM? -> Fit to one, see if it works on another and cut the 2nd cell chemistry from the project if we can't make it work. This is still useful to them as it would affect their hardware design. EIS is more difficult from the hardware design.
 - Regarding general goals "Be guided by what is most practical - whatever's (generally) useful is useful for us".
@@ -98,17 +101,17 @@ LiFETIME: Nicolas Spiesshofer, Alec Sargood, Robert Petrie
 - Discrepancies in the data (every 20th cycle has anomalies, is this the EIS?)
 - Access to LiFETIME's GitHub and previous work
 - Present our progress, and inform the team of our planned next steps
-
-> > 1. Clean, process and visualise all data. See EIS_analysis.ipynb and General_analysis.ipynb for this. `DONE`
-> > 1. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
-> > 1. Get a good picture of how each ECM component links to a physical aspect of the cell through literature review. Document this well.
-> > 1. Have a go at fitting the parameters of the ECM for a single SOC, cycle number and battery type
-> > 1. Investigate whether the ECM is valid for the other battery types, find the error quantitively 
-> > 1. Investigate how the parameters change with SOC and cycle number
-> > 1. Develop an algorithm that takes an EIS spectrum, fits the parameters of the ECM found earlier, and returns the error between the expected parameters and the actual parameters. Use the research on the physical link between ECM components and cell components to output an indication of what areas of the cell have unusual readings and therefore may be degrading, and to what extent. This may be tricky without any data for this, so we might need to find some online or create some.
-> > 1. Investigate whether it is possible to estimate current capacity of a cell from a single EIS reading, by finding the ECM and virtually cycling the model, producing a curve, and calculating capacity from that. This could be really powerful if possible, but would require strong understanding of how the model parameters change as the cell charges/discharges.
-
 - Discuss current issues with ECMs
-> - We managed to fit data to a model using impedance.py, which is streamlined for the application, but it is very slow for complex circuit models. Unless there's a way to speed it up, it probably won't be the best option to use.
-
+  - We managed to fit data to a model using impedance.py, which is streamlined for the application, but it is very slow for complex circuit models. Unless there's a way to speed it up, it probably won't be the best option to use.
 ##### Tasks:
+1. Clean, process and visualise all data. See EIS_analysis.ipynb and General_analysis.ipynb for this. `DONE`
+1. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
+1. Get a good picture of how each ECM component links to a physical aspect of the cell through literature review. Document this well.
+1. Have a go at fitting the parameters of the ECM for a single SOC, cycle number and battery type
+1. Investigate whether the ECM is valid for the other battery types, find the error quantitively 
+1. Investigate how the parameters change with SOC and cycle number
+1. Develop an algorithm that takes an EIS spectrum, fits the parameters of the ECM found earlier, and returns the error between the expected parameters and the actual parameters. Use the research on the physical link between ECM components and cell components to output an indication of what areas of the cell have unusual readings and therefore may be degrading, and to what extent. This may be tricky without any data for this, so we might need to find some online or create some.
+1. Investigate whether it is possible to estimate current capacity of a cell from a single EIS reading, by finding the ECM and virtually cycling the model, producing a curve, and calculating capacity from that. This could be really powerful if possible, but would require strong understanding of how the model parameters change as the cell charges/discharges.
+
+##### Minutes:
+##### Post-Meeting Actions:
