@@ -49,10 +49,6 @@ LiFETIME: Nicolas Spiesshofer, Robert Petrie
 > - Will the cycling pattern affect the EIS?
 **Answer** There's no reason not to use Wh as a more realistic standard. It's just convention that Ah is used. Integrate the discharge cycle only due to charging losses.
 
-- Is there voltage data for smooth charging and discharging, i.e. that one would use for ICA
-
-- How do you actually find dQ/dV
-
 - Do you have any documentation of the work you did before - is the code you used to process the Oxford data available online?
 
 - Where is the code they used?
