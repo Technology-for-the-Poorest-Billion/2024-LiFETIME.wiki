@@ -139,3 +139,58 @@ LiFETIME: Nicolas Spiesshofer, Alec Sargood, Robert Petrie
 
 ##### Minutes:
 ##### Post-Meeting Actions:
+
+Meeting Notes
+20 fast charge cycles @ 1C ~2600mAh
+Slow is C/5 Discharge @ 1C
+19 fast (1C or 2.6A), 1 slow cycle (C/5, 520mA), EIS (33%,66%), discharge, repeat
+look at the chat from the last meeting -> higher resolution
+after is the EIS analysis 
+offset in the cycle numbers needs to be corrected and sent back
+
+access to github code and methodology
+post-project Alec and another guy wanted to investigate more sophisticated methods
+one of the problems they found -> regression curves sensitive to dataset temperature, chemistry -> the very things you want your model to be agnostic to
+another framework
+
+they did their hand selected stuff for the sake of submittal but long term so unsupervised would be a long-term goal
+
+-presented the EIS results to the team.
+- addressed the effective cycle number gap between january and july. 
+- what charge was the cell left at?
+
+how much has the capacity dropped?
+
+explained the linear interpolation of the EIS data
+explains the package used to fit ECM data.
+they asked what the difference between the models are?
+
+Amy explained how well the different models fit, their generality and specificity, and the challenges of ensuring the model has realistic circuit values.
+amy is asked why the range of her predictive models is limited. is it a plotting eroror or is the model not taking the fit.
+
+alec asks whether we consider this lower range if the model is bound by realistic circuit values. 
+
+examples elsewhere in science where different models are used for different parts of the curve. there's no reason to limit the model. at certain parameter ranges you swap them?
+
+what would be in a cell that is predominantly inductive
+what frequency range are we running?
+Inductive effects can likely be neglected -> rewrite what robert.
+
+18650 without charging protection
+stuck in the local minima because the curve......
+but also whether that area is the most important
+try removing some of the data artificially to reduce this mid region overfit
+
+Robert thinks that the high frequencies are more susceptible to errors but that the LifePO4 cell. 
+
+robert suggests that looking at the generality/value tradeoff is well worth focussing on in the report. eg. min degree of complexity required to be useful.
+frequency and magnitude was included in the data
+
+check that kabla would be fine with final report in jupyter format.
+
+(What about the LiFEPO4 cells?)
+assess the accuracy of capacity analysis.
+
+1st nx cell august and january
+
+#todo rewrite in legible format
