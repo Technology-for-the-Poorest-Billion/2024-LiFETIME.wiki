@@ -126,6 +126,7 @@ LiFETIME: Nicolas Spiesshofer, Alec Sargood, Robert Petrie
 - Present our progress, and inform the team of our planned next steps
 - Discuss current issues with ECMs
   - We managed to fit data to a model using impedance.py, which is streamlined for the application, but it is very slow for complex circuit models. Unless there's a way to speed it up, it probably won't be the best option to use.
+  - Discuss BatteryML and PyBamm
 ##### Tasks:
 1. Clean, process and visualise all data. See EIS_analysis.ipynb and General_analysis.ipynb for this. `DONE`
 1. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
