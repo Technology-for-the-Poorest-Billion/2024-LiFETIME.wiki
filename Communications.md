@@ -191,6 +191,10 @@ check that kabla would be fine with final report in jupyter format.
 (What about the LiFEPO4 cells?)
 assess the accuracy of capacity analysis.
 
-1st nx cell august and january
+1st NX cell august and January
+
+- Figure out sampling frequency using manual
+- Misnamed file? Email Nicolas if this is the case
+
 
 #todo rewrite in legible format
