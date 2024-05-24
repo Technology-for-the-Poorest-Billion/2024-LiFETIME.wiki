@@ -24,8 +24,9 @@ We need to focus on feasibility when looking at the literature; What data did th
 GP, PyBamm
 
 ## 20/05/2024
+##### Attendees:
 Cambridge University: Amy Gibbon, Joseph Garvey 
-LiFETIME: Nicolas Spiesshofer, Robert Petrie
+LiFETIME: Robert Petrie
 
 ##### Our progress
 - We have plotted the EIS data.
@@ -89,8 +90,25 @@ _**Objective Two:** Building on the knowledge gained from literature, develop a 
 - Regarding general goals "Be guided by what is most practical - whatever's (generally) useful is useful for us".
 ___
 # 24/05/24
-**Attendees:** Cambridge University: Amy Gibbon, Joseph Garvey
+##### Attendees:
+Cambridge University: Amy Gibbon, Joseph Garvey 
 LiFETIME: Nicolas Spiesshofer, Alec Sargood, Robert Petrie
 
 ##### Agenda:
+- Discrepancies in the data (every 20th cycle has anomalies, is this the EIS?)
+- Access to LiFETIME's GitHub and previous work
+- Present our progress, and inform the team of our planned next steps
+
+> > 1. Clean, process and visualise all data. See EIS_analysis.ipynb and General_analysis.ipynb for this. `DONE`
+> > 1. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
+> > 1. Get a good picture of how each ECM component links to a physical aspect of the cell through literature review. Document this well.
+> > 1. Have a go at fitting the parameters of the ECM for a single SOC, cycle number and battery type
+> > 1. Investigate whether the ECM is valid for the other battery types, find the error quantitively 
+> > 1. Investigate how the parameters change with SOC and cycle number
+> > 1. Develop an algorithm that takes an EIS spectrum, fits the parameters of the ECM found earlier, and returns the error between the expected parameters and the actual parameters. Use the research on the physical link between ECM components and cell components to output an indication of what areas of the cell have unusual readings and therefore may be degrading, and to what extent. This may be tricky without any data for this, so we might need to find some online or create some.
+> > 1. Investigate whether it is possible to estimate current capacity of a cell from a single EIS reading, by finding the ECM and virtually cycling the model, producing a curve, and calculating capacity from that. This could be really powerful if possible, but would require strong understanding of how the model parameters change as the cell charges/discharges.
+
+- Discuss current issues with ECMs
+> - We managed to fit data to a model using impedance.py, which is streamlined for the application, but it is very slow for complex circuit models. Unless there's a way to speed it up, it probably won't be the best option to use.
+
 ##### Tasks:
