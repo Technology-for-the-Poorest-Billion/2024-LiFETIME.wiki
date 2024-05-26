@@ -127,15 +127,6 @@ LiFETIME: Nicolas Spiesshofer, Alec Sargood, Robert Petrie
 - Discuss current issues with ECMs
   - We managed to fit data to a model using impedance.py, which is streamlined for the application, but it is very slow for complex circuit models. Unless there's a way to speed it up, it probably won't be the best option to use.
   - Discuss BatteryML and PyBamm
-##### Tasks:
-1. Clean, process and visualise all data. See EIS_analysis.ipynb and General_analysis.ipynb for this. `DONE`
-1. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
-1. Get a good picture of how each ECM component links to a physical aspect of the cell through literature review. Document this well.
-1. Have a go at fitting the parameters of the ECM for a single SOC, cycle number and battery type
-1. Investigate whether the ECM is valid for the other battery types, find the error quantitively 
-1. Investigate how the parameters change with SOC and cycle number
-1. Develop an algorithm that takes an EIS spectrum, fits the parameters of the ECM found earlier, and returns the error between the expected parameters and the actual parameters. Use the research on the physical link between ECM components and cell components to output an indication of what areas of the cell have unusual readings and therefore may be degrading, and to what extent. This may be tricky without any data for this, so we might need to find some online or create some.
-1. Investigate whether it is possible to estimate current capacity of a cell from a single EIS reading, by finding the ECM and virtually cycling the model, producing a curve, and calculating capacity from that. This could be really powerful if possible, but would require strong understanding of how the model parameters change as the cell charges/discharges.
 
 ##### Minutes:
 ##### Post-Meeting Actions:
@@ -198,3 +189,14 @@ assess the accuracy of capacity analysis.
 
 
 #todo rewrite in legible format
+
+Notes from Amy from the meeting:
+
+- We think the negative section of the plot can be ignored, as a battery does not have an inductive term, and the reason we see this is due to outside effects being amplified at the high frequencies (inductance is proportional to frequency)
+- Try sampling from mid section as this might be heavily weighting MSE result
+- Is the sampling logarithmic or linear? See manual Nicolas sent
+- What battery type are the batteries we are working with? Look into this more
+- Likely we'll reach a trade off between accuracy and applicability
+- Potentially we could combine different models for different parts of the spectrum, although we'd probably want to avoid this
+- Nicolas thought the RC part might be the issue in the ECM I was trying
+ 
