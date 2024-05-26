@@ -2,7 +2,7 @@
 Wednesday 15th: 1st Meeting with LiFETIME
 Thursday 16th: Proposal Presentation
 Monday 20th: 2nd Meeting with LiFETIME
-(Deliverable) Thursday 23rd: Interim Presentation (including complete process proposal, model & data choice + data processing)
+Monday 27th: Interim Presentation
 Tue 4th: Final Presentation
 Thu 6th: Documentation Deadline.
 
