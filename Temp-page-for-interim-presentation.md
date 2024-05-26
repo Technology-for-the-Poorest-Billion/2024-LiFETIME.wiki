@@ -1,15 +1,14 @@
-LiFETIME
-
-### Work done so far:
+### Work done so far 
+Briefly present:
 - Joe: Capacity analysis
 - Amy: EIS and ECM
 
-### Issues faced:
+### Issues faced
 - We didn’t get access to LiFETIME’s GitHub until last Friday despite our pestering, which was a shame but it didn’t stop us making progress in other areas
 - Difficulty with data, unclear labelling and naming conventions and general lack of documentation of the data slowed us down. It’s not entirely cleared up yet, we still are waiting for some clarification as Nicolas is checking details for us.
 - The LiFETIME team are pretty busy, and they all have different areas of expertise so when we’ve met with one or two members they weren’t always able to answer every question we had
 
-### Demonstrate feasibility: 
+### Demonstrate feasibility
 - I can show ECM plots and talk about how even if we find out its unfeasible, its still useful
 
 ### Personal and technical development (what have you learnt and how have you learned it?)
