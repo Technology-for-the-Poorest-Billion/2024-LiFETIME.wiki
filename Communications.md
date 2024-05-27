@@ -1,4 +1,13 @@
-## Meeting 12/05/2024
+___
+## Email 14/05/2024
+- Nicolas shares dataset via onedrive.
+- Naming scheme:
+  - RS: Lithium iron phosphate chemistry (RS Pro)
+  - NX: Lithium iron phosphate chemistry (Enix)
+  - SG: Lithium cobalt oxide chemistry (Samsung)
+  - "So, SG004 is the Samsung battery, battery ID 4 that we tested."
+___
+## Meeting 15/05/2024
 ##### Attendees:
 Cambridge University: Amy Gibbon, Joseph Garvey 
 LiFETIME: Nicolas Spiesshofer, Robert Petrie
@@ -22,14 +31,6 @@ We need to focus on feasibility when looking at the literature; What data did th
 
 ##### Python packages to consider:
 GP, PyBamm
-___
-## Email 14/05/2024
-- Nicolas shares dataset via onedrive.
-- Naming scheme:
-  - RS: Lithium iron phosphate chemistry (RS Pro)
-  - NX: Lithium iron phosphate chemistry (Enix)
-  - SG: Lithium cobalt oxide chemistry (Samsung)
-  - "So, SG004 is the Samsung battery, battery ID 4 that we tested."
 ___
 ## Meeting 20/05/2024
 ##### Attendees:
