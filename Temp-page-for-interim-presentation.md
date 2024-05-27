@@ -1,3 +1,8 @@
+### How our objective has changed
+- Since our last presentation, we've explored the data, creating visualisations and performing preliminary analysis
+- Following three meetings with the LiFETIME team, our direction is now looking towards fitting an equivalent circuit model to the provided EIS data for one battery, and determining how well this fits for other battery types
+- Investigate the trade-off between applicability and accuracy.
+
 ### Work done so far 
 Briefly present:
 - Joe: Capacity analysis
