@@ -45,10 +45,11 @@ Personal and technical development (what have you learnt and how have you learne
 
 ### Update the project development time-line and present a plan for completion
 Our next steps are:
-1. Clean, process and visualise the EIS data. `DONE`
-2. Document the data to a high level, so that anyone looking to use the data in the future doesn’t have to figure it all out like we did.
-3. Choose an ECM, using literature and our EIS data. We can just replicate an ECM from literature, or create a unique one to match our EIS data.
-4. Get a good picture of how each ECM component links to a physical aspect of the cell through literature review, and document this.
-5. Fit the parameters of the ECM for a single SOC, cycle number and battery type
-6. Investigate whether the ECM is valid for the other battery types, find the error quantitively 
-7. Investigate how the parameters change with SOC and cycle number
+1. Clean, process and visualise the EIS data (DONE)
+1. Document the data
+1. Choose an ECM, using literature and our EIS data, building on current progress
+1. Get a better picture of how each ECM component links to a physical aspect of the cell
+1. Fit the parameters of the ECM for a single SOC, cycle number and battery type
+1. Investigate whether the ECM is valid for the other battery types
+1. Investigate how the ECM parameters change with SOC and cycle number
+
