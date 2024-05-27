@@ -1,7 +1,17 @@
 ### How our objective has changed
+- When we last spoke, our objectives were to decide between EIS and ICA and create a model based on which ever method we chose
 - Since our last presentation, we've explored the data, creating visualisations and performing preliminary analysis
 - Following three meetings with the LiFETIME team, our direction is now looking towards fitting an equivalent circuit model to the provided EIS data for one battery, and determining how well this fits for other battery types
-- Investigate the trade-off between applicability and accuracy.
+- This decision was based on the fact EIS is quicker
+- LiFETIME hasn't pursued this at all so far, and since we still haven't got access to the LiFETIME GitHub, it made sense to do this rather than work on something they already have code for 
+
+Our new objectives are:
+- Clean, process and visualise the EIS data 
+This is following our feedback on our contingency plan from last time. We've already completed this, as you'll see.
+- Take an EIS route, finding an ECM and fitting it
+- Investigate the trade-off between applicability and accuracy
+- Reporting the feasibility of this approach
+
 
 ### Work done so far 
 
@@ -15,14 +25,14 @@ EIS
 ECM
 - describe plots
 
+### Demonstrate feasibility
+- From current ECM progress we can see that it should be feasible to achieve fitting of parameters in the remaining time frame
+- Even if we find out it's not feasible, it's still useful
+
 ### Issues faced
 - We didn’t get access to LiFETIME’s GitHub until last Friday despite our pestering, which was a shame but it didn’t stop us making progress in other areas
 - Difficulty with data, unclear labelling and naming conventions and general lack of documentation of the data slowed us down. It’s not entirely cleared up yet, we still are waiting for some clarification as Nicolas is checking details for us.
 - The LiFETIME team are pretty busy, and they all have different areas of expertise so when we’ve met with one or two members they weren’t always able to answer every question we had
-
-### Demonstrate feasibility
-- From current ECM progress we can see that it should be feasible to achieve fitting of parameters in the remaining time frame
-- Even if we find out it's not feasible, it's still useful
 
 ### Personal and technical development (what have you learnt and how have you learned it?)
 Personal and technical development (what have you learnt and how have you learned it?)
