@@ -4,9 +4,6 @@
 - Investigate the trade-off between applicability and accuracy.
 
 ### Work done so far 
-Briefly present:
-- Joe: Capacity analysis
-- Amy: EIS and ECM
 
 EIS
 - EIS is performed in a very short period of time, just a few minutes, within charging cycles that ran over several days
@@ -14,6 +11,9 @@ EIS
 - I cleaned the data to remove the zeros, and plotted the EIS spectrum, Nyquist diagrams, for all the battery types
 - We only had 4 cycles, so I generated synthetically a full data set with an EIS for every cycle using interpolation
 - Discuss how the last cycle in August does not match the first cycle in January, and how the synthetic data helped to show this.
+
+ECM
+- describe plots
 
 ### Issues faced
 - We didn’t get access to LiFETIME’s GitHub until last Friday despite our pestering, which was a shame but it didn’t stop us making progress in other areas
@@ -42,15 +42,3 @@ Our next steps are:
 5. Fit the parameters of the ECM for a single SOC, cycle number and battery type
 6. Investigate whether the ECM is valid for the other battery types, find the error quantitively 
 7. Investigate how the parameters change with SOC and cycle number
-
-**UPDATED TIMELINE NEEDED**
-
-We are looking to submit a Jupyter notebook for our final report, so we can have interactive plots and code that can be run as you read - is this acceptable?
-
-## Important
-**_Value will be given to:_**
-**_* Team working skills, good log of work done and issues_**
-**_* Troubleshooting skills and the ability to reassess objectives when necessary._**
-**_* Technical characterisation of how well the prototype meets the project objective_**
-
-**_Presentations should be 5 minutes long per student. Make sure you split the time evenly between team members. Each student would ideally present a specific aspect they have contributed to (giving credits to other where appropriate) and briefly explain how the work package they present fits within the overall project. Marks are individual. They will reflect the overall progress of the project, the individual contribution to the project, and the quality of the presentation._**
