@@ -72,7 +72,7 @@ impedance.py is very streamlined, but its very slow for complex circuit models. 
 
   1. Start our final report notebook, and summarise everything we presented today in prose, alongside the diagrams. `BOTH`, `JOE` can you make the collab?
   1. Reference EVERYTHING. Clearly show where every thought came from. `BOTH`
-  2. Continue ECM analysis, but cap time spent `AMY` and would be useful for `JOE` to collate any research/knowledge on how ECM components link to physical components/ degradation modes
+  2. Continue ECM analysis, but cap time spent. `AMY`, and would be useful for `JOE` to collate any research/knowledge on how ECM components link to physical components/ degradation modes
  
 
 
