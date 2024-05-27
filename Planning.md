@@ -66,13 +66,13 @@ impedance.py is very streamlined, but its very slow for complex circuit models. 
 ### Document the data
 
   1. Create a markdown file in the Data folder, and write everything we know about the data there. `JOE`
-  2. Upload cleaned EIS files to Data folder?
+  2. Upload cleaned EIS files to Data folder? `AMY`
 
 ### Focus on delivering the work we've already done in a really useful format, before the ECM analysis
 
-  1. Start our final report notebook, and summarise everything we presented today in prose, alongside the diagrams.
-  1. Reference EVERYTHING. Clearly show where every thought came from.
-  2. Continue ECM analysis, but cap time spent 
+  1. Start our final report notebook, and summarise everything we presented today in prose, alongside the diagrams. `BOTH`, `JOE` can you make the collab?
+  1. Reference EVERYTHING. Clearly show where every thought came from. `BOTH`
+  2. Continue ECM analysis, but cap time spent `AMY` and would be useful for `JOE` to collate any research/knowledge on how ECM components link to physical components/ degradation modes
  
 
 
