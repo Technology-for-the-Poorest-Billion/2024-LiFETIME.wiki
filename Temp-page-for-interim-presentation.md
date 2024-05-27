@@ -27,7 +27,7 @@ ECM
 
 ### Demonstrate feasibility
 - From current ECM progress we can see that it should be feasible to achieve fitting of parameters in the remaining time frame
-- Even if we find out it's not feasible, it's still useful
+- Even if we find out it's not feasible to have a single ECM for the different battery types, it's still useful
 
 ### Issues faced
 - We didn’t get access to LiFETIME’s GitHub until last Friday despite our pestering, which was a shame but it didn’t stop us making progress in other areas
