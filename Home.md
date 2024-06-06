@@ -5,7 +5,7 @@
 
 **Objective Three:** Validate the model against cell cycling data and discuss how well it captures real cell behaviour, consider what trade-offs were necessary for practical model implementation. What do you need to be able to measure/infer from a real cell for a suitably accurate model? Consider evaluating the model for a range of possible uses e.g. on-device implementation, power requirements, synthetic data generation, unsupervised machine learning coupling.  
 
-## References
+## References supplied by LiFETIME
 1. Westerhoff, U., Kurbach, K., Lienesch, F. & Kurrat, M. Analysis of Lithium-Ion Battery Models Based on 
 Electrochemical Impedance Spectroscopy. Energy Technol. 4, 1620–1630 (2016). 
 2. Itou, Y. & Ukyo, Y. Performance of LiNiCoO2 materials for advanced lithium-ion batteries. J. Power 
