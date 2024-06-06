@@ -1,6 +1,69 @@
-[Research Summary](/Research/Summary)
-- Details our key conclusions and thoughts.
+# Project Brief and Connections with Literature
+- Wide range of degradation modes -> limits ability to make use of capacity.
+- Reuse or recycle??? See the stuff I saw on LinkedIn
+- Possible approaches:
+	- Intrusive techniques - More and better data, but typically destroys battery.
+		- Reconstruction with new electrodes. -> See "Performance of LiNiCoO2 materials for advanced lithium-ion batteries|(2)"
+		- Analysis of gas generation -> See "Gas evolution behaviors for several cathode materials in lithium-ion batteries.|(3)"
+		- Calorimetry -> See "Thermal stability of LiPF6/EC + DEC electrolyte with charged electrodes for lithium ion batteries.|(4)"
+	- Non-Intrusive - Allows continued operation and in-situ monitoring but costly (in time and/or money)
+		- Cell Cycling
+			- Single 2.5Ah cell takes 2.5hrs to charge @1A. Slow charging provides better insight and is less harsh -> see "Rate dependency of incremental capacity analysis (dQ/dV) as a diagnostic tool for lithium-ion batteries.|(7)". Results in tradeoff. -> unsuitable for rapid or in-situ testing.
+		- Electrochemical Impedance Spectroscopy (EIS) -> See "Electrochemical impedance spectroscopy for lithium-ion cells Test equipment and procedures for aging and fast characterization in time and frequency domain.|(5)"
+		- Incremental Capacity Analysis -> See "Best practices for incremental capacity analysis.|(6)"
+	- "Middle Ground" -> Physically informed modelling
+		- "Digital twin" of the cell -> can predict key factors (capacity, likely failure modes).
+		- Equivalent Circuit Modelling.
+			- eg. represent dielectric as a capacitor with leakage resistance.
+			- Can use varying degrees of complexity in the model.
 
+**The goal is to develop a method of NDT that can be used to obtain model parameters.**
+NDT limits parameters to measurable or inferable characteristics.
+We have a small dataset of cycling and EIS measurements of 18650 cells.
+
+# High-Level / Introductory Reading
+Most of this comes from Wikipedia and from reading the sources cited in the page, but the results of them can be summarised as:
+
+Lithium ion batteries work by adding and removing lithium ions into a solid, conducting solid's structure.
+Negative (anode when discharging) electrode typically graphite.
+Positive (cathode when discharging) is a metal oxide or phosphate.
+Electrolyte (conducts ions not electrons) is a lithium salt (ionic compound) in an organic solvent.
+Separator prevents the positive and negative layers from shorting.
+The Lithium ions move between the two electrode materials via the conducting electrolyte solution.
+
+Factors affecting cycle life:
+- Temperature (strongly dependent. low degradation 5<T<35)
+- Current (Charge/Discharge)
+- Depth of discharge
+
+Some researchers use cumulative discharge as a measure of battery age.
+
+## Degradation Mechanisms
+From: Vermeer, W.; Mouli, G. R. C.; Bauer, P. - IEEE TRANSACTIONS ON TRANSPORTATION ELECTRIFICATION, VOL. 8, NO. 2, JUNE 2022\10.1109/TTE.2021.313835
+![insertalttext](2022-Vermeer-F2.jpg)
+
+1. Reduction of organic carbonate electrolyte at anode -> Solid Electrolyte Interface grows -> Irreversibly traps $Li+$ , reducing amount available for battery storage.
+	1. Indicators -> Ohmic Impedance increases, reduced charge.
+	2. Antecedents -> At const T, interface film thickness $\propto$ time spent in charged state. Doesn't occur with titanate anodes vs graphite nodes.
+	3. Risks -> At high T, or under damage the electrolyte reduction can proceed explosively.
+2. Lithium metal plating -> reduces Li+ availability + causes internal short circuiting and combustion.
+	1. Indicators -> Larger slopes of capacity loss and resistance increase per cycle.
+	2. Antecedents -> Fast charging, low temperatures increase likelihood.
+	3. Risks -> Combustion.
+3. Loss of (+ or -,  eg Mn3+) electroactive materials due to dissolution cracking, exfoliation, detachment or volume change during cycling causes strains.
+	1. Indicators -> Increased resistance (lower power), charge reduces.
+4. Structural degradation of cathode materials such as Li+, Ni2+ cation mixing with nickel-rich materials.
+	1. Indicators -> Electrode saturation, loss of charge, "voltage fade" -> #todo what does this mean
+5. Negative copper current collector corrosion/dissolution
+	1. Antecedents -> Low cell voltages
+6. PVDF binder degradation -> causes detachment of electroactive materials, loss of Ah charge
+
+Theories from researches?
+Anode aging responsible for most of the capacity loss. (1)
+Manganese cathodes age faster possibly due to the Mn ion dissolution (3)
+Theorise that degradation follows same pathways at 25 as 50C but with half speed.
+
+# Paper Summaries
 ## Analysis of Lithium-Ion Battery Models Based on Electrochemical Impedance Spectroscopy.
 *Westerhoff, U., Kurbach, K., Lienesch, F. & Kurrat, M. Analysis of Lithium-Ion Battery Models Based on Electrochemical Impedance Spectroscopy. Energy Technol. 4, 1620–1630 (2016).*
 ###### What does the paper do?
@@ -50,10 +113,30 @@ There is a 2023 correction to this article, where they had accidentally placed f
 - Article provides synthetic and real training set.
 #todo unfinished
 
+## Other Papers from LiFETIME
+## Performance of LiNiCoO2 materials for advanced lithium-ion batteries:
+*Itou, Y. & Ukyo, Y. Performance of LiNiCoO2 materials for advanced lithium-ion batteries. J. Power Sources 146, 39–44 (2005)*
+## Gas evolution behaviors for several cathode materials in lithium-ion batteries.
+*Kong, W., Li, H., Huang, X. & Chen, L. Gas evolution behaviors for several cathode materials in lithium-ion batteries. J. Power Sources 142, 285–291 (2005).*
+## Thermal stability of LiPF6/EC + DEC electrolyte with charged electrodes for lithium ion batteries.
+*Wang, Q., Sun, J., Yao, X. & Chen, C. Thermal stability of LiPF6/EC + DEC electrolyte with charged electrodes for lithium ion batteries. Thermochim. Acta 437, 12–16 (2005).*
+## Electrochemical impedance spectroscopy for lithium-ion cells: Test equipment and procedures for aging and fast characterization in time and frequency domain.
+*Lohmann, N., Weßkamp, P., Haußmann, P., Melbert, J. & Musch, T. Electrochemical impedance spectroscopy for lithium-ion cells: Test equipment and procedures for aging and fast characterization in time and frequency domain. J. Power Sources 273, 613–623 (2015).*
+## Best practices for incremental capacity analysis.
+*Dubarry, M. & Anseán, D. Best practices for incremental capacity analysis. Front. Energy Res. 10, (2022)*
+There is a 2023 correction to this article, where they had accidentally placed figure 12 twice.
+- Incremental capacity analysis $\frac{dQ}{dV} = f(V)$, first introduced by [[#^Bloom-2005]] can identify battery degradation modes.
+- Current, voltage (things we already sense) => material chemistry/thermo => state of battery.
+- Analysis is chemistry dependent  -> unknown generality -> Literature is a "minefield" according to [[#^Xu-2022]]
+- Article provides synthetic and real training set.
+#todo unfinished
+## Rate dependency of incremental capacity analysis (dQ/dV) as a diagnostic tool for lithium-ion batteries.
+*Fly, A. & Chen, R. Rate dependency of incremental capacity analysis (dQ/dV) as a diagnostic tool for lithium-ion batteries. J. Energy Storage 29, 101329 (2020).*
+# Further Reading
+
 ### More on ICA
 [ICA - Lucas Albuquerque.pdf](https://github.com/Technology-for-the-Poorest-Billion/2024-LiFETIME/files/15310935/ICA.-.Lucas.Albuquerque.pdf)
 
-# Further Reading
 ## Xu-2022
 *Xu, K. (2022). Navigating the minefield of battery literature. Commun. Mat. 3(1), 31. doi:10.1038/s43246-022-00251-5*
 
@@ -195,3 +278,17 @@ such as lithium plating and the growth of the SEI layer.
 - Linear still performs better than ML.
 # D Ablation Study
 > *Ablation* is the process of removing components from an AI system or model to understand what that component contributes.
+
+# The Knees Paper
+One of the best papers I've read on the topic, and the source of my information for the project proposal presentation. Explains why people see sudden capacity loss in phone batteries etc.
+
+*Review - "Knees" in Lithium-Ion Battery Aging Trajectories, Peter M. Attia et al 2022 J. Electrochem. Soc. 169 06051*
+https://iopscience.iop.org/article/10.1149/1945-7111/ac6d13/pdf
+
+# How do EIS characteristics relate to cell characteristics?
+*Biologic.net Why use EIS for battery research? (June 2023)* https://www.biologic.net/topics/why-use-electrochemical-impedance-spectroscopy-for-battery-research/
+![alt text](image-1.png)
+Doesn't cite a source, but information and image is also in this presentation https://fbicrc.com.au/wp-content/uploads/2020/03/Session-2-FBICRC-participant-summit-presentations.pdf
+
+See if we can find info replicating this elsewhere.
+This article suggests that high frequencies correspond to the ohmic resistance of the electrolyte, the middle frequencies to SEI capacitance and the electron transfer rate and the low frequencies give information about the diffusion processes of species within the insertion material at the negative electrode.
