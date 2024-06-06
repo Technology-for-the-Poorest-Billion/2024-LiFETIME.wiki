@@ -1,23 +1,10 @@
-# Project Brief
- Wide range of degradation modes -> limits ability to make use of capacity.
-- Reuse or recycle??? See the stuff I saw on LinkedIn
-- Possible approaches:
-	- Intrusive techniques - More and better data, but typically destroys battery.
-		- Reconstruction with new electrodes. -> See (2)
-		- Analysis of gas generation -> See (3)
-		- Calorimetry -> See (4)
-	- Non-Intrusive - Allows continued operation and in-situ monitoring but costly (in time and/or money)
-		- Cell Cycling
-			- Single 2.5Ah cell takes 2.5hrs to charge @1A. Slow charging provides better insight and is less harsh -> see (7). Results in tradeoff. -> unsuitable for rapid or in-situ testing.
-		- Electrochemical Impedance Spectroscopy (EIS) -> See (5)
-		- Incremental Capacity Analysis -> See (6)
-	- "Middle Ground" -> Physically informed modelling
-		- "Digital twin" of the cell -> can predict key factors (capacity, likely failure modes).
-		- Equivalent Circuit Modelling. -> See (1)
-			- eg. represent dielectric as a capacitor with leakage resistance.
-			- Can use varying degrees of complexity in the model.
+# Project Objectives from LiFETIME
+**Objective One:** Review existing literature on lithium-ion cell modelling. Consider metrics such as model complexity, applicability to real-world cells, accuracy, and flexibility (i.e. is the model specific to one cell, or could it be used generically) 
 
-**The goal is to develop a method of NDT that can be used to obtain model parameters.**
+**Objective Two:** Building on the knowledge gained from literature, develop a model suitable for practical analysis of real-world cells. The goal here is to produce a model which captures the complexity of Li-Ion cells well enough for sufficiently accurate modelling (you will need to decide what ‘sufficient’ means), without being so complex that it’s either highly specific to one cell, or impractical to measure/infer parameters from a cell. This could be achieved by replicating/combining elements of models from literature or developing a novel model. 
+
+**Objective Three:** Validate the model against cell cycling data and discuss how well it captures real cell behaviour, consider what trade-offs were necessary for practical model implementation. What do you need to be able to measure/infer from a real cell for a suitably accurate model? Consider evaluating the model for a range of possible uses e.g. on-device implementation, power requirements, synthetic data generation, unsupervised machine learning coupling.  
+
 ## References
 1. Westerhoff, U., Kurbach, K., Lienesch, F. & Kurrat, M. Analysis of Lithium-Ion Battery Models Based on 
 Electrochemical Impedance Spectroscopy. Energy Technol. 4, 1620–1630 (2016). 
